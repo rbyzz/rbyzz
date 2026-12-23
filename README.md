@@ -2,7 +2,7 @@
 
 meow
 
-<img align="center" width="446" height="386" alt="IleLpAjFBzUBSpX-nobg" src="https://github.com/user-attachments/assets/aa2db891-5fea-43b3-bed2-2f4b35faca41" />
+<p align="center" width="446" height="386" alt="IleLpAjFBzUBSpX-nobg" src="https://github.com/user-attachments/assets/aa2db891-5fea-43b3-bed2-2f4b35faca41" />
 
 
 
