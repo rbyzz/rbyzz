@@ -1,6 +1,4 @@
-<img width="929" height="204" alt="image" src="https://github.com/user-attachments/assets/7fbcc878-6000-4ce0-b0d5-98703f19f64d" />
-
-<p align="center">
-  <img width="230" height="204" alt="IleLpAjFBzUBSpX-nobg" src="https://github.com/user-attachments/assets/515f718d-1d84-488e-9b9f-118cf3017f2e" />
-</p>
-
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="90">
+  <text x="50%" y="50%" text-anchor="middle" dominant-baseline="middle"
+        fill="#ff1695" font-size="32">𝓦𝓔𝓛𝓒𝓞𝓜𝓔</text>
+</svg>
