@@ -1,4 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="90">
-  <text x="50%" y="50%" text-anchor="middle" dominant-baseline="middle"
-        fill="#ff1695" font-size="32">𝓦𝓔𝓛𝓒𝓞𝓜𝓔</text>
-</svg>
+                                            im never touching this app again
+                                     
+                        ˙ ₊ ⊹ ⁺ . ⊹ ˙ ₊ ⊹˙ ₊ ⊹ ⁺ . ⊹ ˙ ₊ ⊹˙ ₊ ⊹ ⁺ . ⊹ ˙ ₊ ⊹˙ ₊ ⊹ ⁺ . ⊹ ˙ ₊ ⊹                        
+<img width="890" height="550" alt="image" src="https://github.com/user-attachments/assets/0f3d9b16-85a1-49b8-acfd-c3c39ee71068" />
+
