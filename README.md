@@ -1,5 +1,6 @@
-                                            im never touching this app again
-                                     
-                        ˙ ₊ ⊹ ⁺ . ⊹ ˙ ₊ ⊹˙ ₊ ⊹ ⁺ . ⊹ ˙ ₊ ⊹˙ ₊ ⊹ ⁺ . ⊹ ˙ ₊ ⊹˙ ₊ ⊹ ⁺ . ⊹ ˙ ₊ ⊹                        
+<p align="center">𝓘𝓶 𝓷𝓮𝓿𝓮𝓻 𝓽𝓸𝓾𝓬𝓱𝓲𝓷𝓰 𝓽𝓱𝓲𝓼 𝓪𝓹𝓹 𝓪𝓰𝓪𝓲𝓷</p>      
 <img width="890" height="550" alt="image" src="https://github.com/user-attachments/assets/0f3d9b16-85a1-49b8-acfd-c3c39ee71068" />
+
+
+<p align="center">𝓶𝓲𝔃𝓲 𝓯𝓲𝓬𝓽𝓴𝓲𝓷 !!</p>  
 
