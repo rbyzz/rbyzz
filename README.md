@@ -14,7 +14,7 @@
 <p align="center"> 𝓘'𝓶 𝓪𝔀𝓴𝔀𝓪𝓻𝓭 𝓪𝔃 𝓱𝓮𝓵𝓵 𝓪𝓻𝓸𝓾𝓷𝓭 𝓷𝓮𝔀 𝓹𝓮𝓸𝓹𝓵𝓮, 𝔃𝓸 𝓭𝓸𝓷'𝓽 𝓶𝓲𝓷𝓭 𝓶𝓮!!
 
 # <p align="center"> "𝓂𝓎 ℊℴ𝒹, 𝓂𝓎 𝓊𝓃𝒾𝓋ℯ𝓇𝓈ℯ..."
-<img width="498" height="281" alt="rLAIMiwJDOSFI" src="https://github.com/user-attachments/assets/12f1d8c7-b0d8-4ac4-83b4-300181e1cc8e" />
+<p align="center">  <img width="498" height="281" alt="rLAIMiwJDOSFI" src="https://github.com/user-attachments/assets/12f1d8c7-b0d8-4ac4-83b4-300181e1cc8e" />
 
   
   # <p align="center"> 𝔻ℕ𝕀
