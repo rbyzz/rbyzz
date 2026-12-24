@@ -23,6 +23,7 @@
    # <p align="center"> ✦•┈๑⋅⋯ ୨୧ ⋯⋅๑┈•✦ 
    
    
-<img width="890" height="550" alt="40c1bb8f93c1276682240c4ecccb08b0-Photoroom" src="https://github.com/user-attachments/assets/7e69dcc3-2d8d-4b9f-9d8b-d57dbbaeb86e" />
+<img width="736" height="414" alt="757165921-7e69dcc3-2d8d-4b9f-9d8b-d57dbbaeb86e-Photoroom" src="https://github.com/user-attachments/assets/fd158e8c-016b-4bfc-b433-4d95dd73b5f8" />
+
 
 # <p align="center"> [**𝒞ℴ𝓁ℴ𝓇 𝒯𝓇ℯℯ !**](https://colormytree.me/2026/01M9AKH5SJYVB9N4SKGCP1PQB8)
