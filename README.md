@@ -13,6 +13,10 @@
 <p align="center"> 𝓘'𝓶 𝓲𝓷 𝓪 𝓵𝓸𝓽 𝓸𝓯 𝓯𝓪𝓷𝓭𝓸𝓶𝔃 𝓪𝓷𝓭 𝓱𝓪𝓿𝓮 𝓶𝓪𝓷𝔂 𝓴𝓲𝓷𝔃!! 𝓯𝓮𝓮𝓵 𝓯𝓻𝓮𝓮 𝓽𝓸 𝓪𝔃𝓴 𝓶𝓮 𝓪𝓫𝓸𝓾𝓽 𝓽𝓱𝓮𝓶 (❁´◡`❁) 
 <p align="center"> 𝓘'𝓶 𝓪𝔀𝓴𝔀𝓪𝓻𝓭 𝓪𝔃 𝓱𝓮𝓵𝓵 𝓪𝓻𝓸𝓾𝓷𝓭 𝓷𝓮𝔀 𝓹𝓮𝓸𝓹𝓵𝓮, 𝔃𝓸 𝓭𝓸𝓷'𝓽 𝓶𝓲𝓷𝓭 𝓶𝓮!!
 
+# <p align="center"> "𝓂𝓎 ℊℴ𝒹, 𝓂𝓎 𝓊𝓃𝒾𝓋ℯ𝓇𝓈ℯ..."
+<img width="498" height="281" alt="rLAIMiwJDOSFI" src="https://github.com/user-attachments/assets/12f1d8c7-b0d8-4ac4-83b4-300181e1cc8e" />
+
+  
   # <p align="center"> 𝔻ℕ𝕀
   ### <p align="center"> 𝙱𝚊𝚜𝚒𝚌 𝙳𝙽𝙸 𝚌𝚛𝚒𝚝𝚎𝚛𝚒𝚊
   <p align="center"> ℝ𝕒𝕔𝕚𝕤𝕥𝕫, 𝕩𝕖𝕟𝕠𝕡𝕙𝕠𝕓𝕖𝕫,
