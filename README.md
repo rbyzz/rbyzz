@@ -23,4 +23,5 @@
    # <p align="center"> ✦•┈๑⋅⋯ ୨୧ ⋯⋅๑┈•✦ 
    
    
-   <img width="890" height="550" alt="8ab98db38a693705b20e8c0a60523acc" src="https://github.com/user-attachments/assets/362650e8-8622-49c5-a26a-46b512696bdf" />
+<img width="890" height="550" alt="40c1bb8f93c1276682240c4ecccb08b0-Photoroom" src="https://github.com/user-attachments/assets/2523321a-2eb1-4e7b-bd67-96b35b0dba99" />
+
