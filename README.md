@@ -21,4 +21,5 @@
  <p align="center"> 𝕥𝕣𝕒𝕟𝕤𝕡𝕙𝕠𝕓𝕖𝕤, 𝕡𝕣𝕠𝕤𝕙𝕚𝕡𝕡𝕖𝕣𝕤, 𝕖𝕥𝕔.
  <p align="center"> {+} 𝕓𝕖𝕚𝕟𝕘 𝕗𝕣𝕖𝕒𝕜𝕪 𝕚𝕤 𝕗𝕚𝕟𝕖 𝕛𝕦𝕤𝕥 𝕕𝕠𝕟𝕥 𝕥𝕒𝕜𝕖 𝕚𝕥 𝕥𝕠𝕠 𝕗𝕒𝕣 𝕦𝕟𝕝𝕖𝕤𝕤 𝕨𝕖'𝕣𝕖 𝕣𝕖𝕒𝕝𝕝𝕪 𝕔𝕝𝕠𝕤𝕖
 
-   <img width="739" height="349" alt="8ab98db38a693705b20e8c0a60523acc" src="https://github.com/user-attachments/assets/362650e8-8622-49c5-a26a-46b512696bdf" />
+<p align="center"
+   <img width="549" height="349" alt="8ab98db38a693705b20e8c0a60523acc" src="https://github.com/user-attachments/assets/362650e8-8622-49c5-a26a-46b512696bdf" />
